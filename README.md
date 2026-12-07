@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Ernest Tofan — Brand, UI/UX, Game UI and Motion Designer" />
-<img src="./about.svg" width="100%" alt="About: designing interfaces people remember. 500+ clients delivered, 6+ years designing." />
-<img src="./experience.svg" width="100%" alt="Experience: Devsolution, Steser Electro, Replace Studios, Evexi Technology, Devify Studio" />
-<img src="./toolkit.svg" width="100%" alt="Toolkit: Figma, Adobe Creative Cloud, Blender, Cinema 4D, Spline, Rive, Framer, Webflow, DaVinci Resolve and AI tools" />
+<img src="./GitHub%20upload/hero.webp" width="100%" alt="Ernest Tofan — Brand, UI/UX, Game UI and Motion Designer" />
+<img src="./GitHub%20upload/about.webp" width="100%" alt="About: designing interfaces people remember. 500+ clients delivered, 6+ years designing." />
+<img src="./GitHub%20upload/experience.webp" width="100%" alt="Experience: Devsolution, Steser Electro, Replace Studios, Evexi Technology, Devify Studio" />
+<img src="./GitHub%20upload/toolkit.webp" width="100%" alt="Toolkit: Figma, Adobe Creative Cloud, Blender, Cinema 4D, Spline, Rive, Framer, Webflow, DaVinci Resolve and AI tools" />
 
-<img src="./divider-work.svg" width="100%" alt="Selected work" />
+<img src="./GitHub%20upload/divider-work.svg" width="100%" alt="Selected work" />
 
 <table>
 <tr>
@@ -24,16 +24,18 @@
 
 <sub>More FiveM work for 500+ clients on <a href="https://www.behance.net/replacestudios">Replace Studios</a> · full portfolio on <a href="https://www.behance.net/devify">Devify</a></sub>
 
-<img src="./divider-connect.svg" width="100%" alt="Connect" />
+<img src="./GitHub%20upload/divider-connect.svg" width="100%" alt="Connect" />
 
-<a href="https://devsolution.ro"><img src="./btn-site.svg" height="44" alt="devsolution.ro" /></a>
-<a href="https://www.behance.net/devsolutionro"><img src="./btn-devsolution.svg" height="44" alt="Devsolution" /></a>
-<a href="https://www.behance.net/replacestudios"><img src="./btn-replace.svg" height="44" alt="Replace Studios" /></a>
-<a href="https://www.behance.net/devify"><img src="./btn-devify.svg" height="44" alt="Devify" /></a>
-<a href="https://www.instagram.com/ernestt69"><img src="./btn-instagram.svg" height="44" alt="@ernestt69" /></a>
-<a href="mailto:tofanernest2@gmail.com"><img src="./btn-email.svg" height="44" alt="Email" /></a>
+<a href="https://devsolution.ro"><img src="./GitHub%20upload/btn-site.svg" height="44" alt="devsolution.ro" /></a>
+<a href="https://www.behance.net/devsolutionro"><img src="./GitHub%20upload/btn-devsolution.svg" height="44" alt="Devsolution" /></a>
+<a href="https://www.behance.net/replacestudios"><img src="./GitHub%20upload/btn-replace.svg" height="44" alt="Replace Studios" /></a>
+<a href="https://www.behance.net/devify"><img src="./GitHub%20upload/btn-devify.svg" height="44" alt="Devify" /></a>
+<a href="https://www.instagram.com/ernestt69"><img src="./GitHub%20upload/btn-instagram.svg" height="44" alt="@ernestt69" /></a>
+<a href="mailto:tofanernest2@gmail.com"><img src="./GitHub%20upload/btn-email.svg" height="44" alt="Email" /></a>
 
 <br /><br />
 <sub>Bucharest, Romania · Romanian · English · French · German</sub>
+<br />
+<sub><sub>Ambient motion clips: Pinterest references</sub></sub>
 
 </div>
